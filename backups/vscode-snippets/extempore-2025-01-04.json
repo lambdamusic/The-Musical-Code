@@ -882,14 +882,14 @@
     "sym-chords": {
         "prefix": "sym-chords",
         "body": [
-            "'${1:M|m|Msus|M4|M6|M64|M7|M65|M43|M42|M2|M7#4|M9|7|9|65|43|2|42|msus|m4|m6|m64|m7|m65|m43|m42|m2|m9|m7b5|d|d6|d64|d7|d65|d43|d42|d2}"
+            "'${1|M,m,Msus,M4,M6,M64,M7,M65,M43,M42,M2,M7#4,M9,7,9,65,43,2,42,msus,m4,m6,m64,m7,m65,m43,m42,m2,m9,m7b5,d,d6,d64,d7,d65,d43,d42,d2|}"
         ],
         "description": "Chord symbols"
     },
     "sym-scales": {
         "prefix": "sym-scales",
         "body": [
-            "'${1:M|m|pentatonic|wholetone|chromatic|octatonic|messiaen1|messiaen2|messiaen3|messiaen4|messiaen5|messiaen6|messiaen7|ionian|dorian|phrygian|lydian|lydian-dominant|lydian-mixolydian|mixolydian|aeolian|locrian}"
+            "'${1|M,m,pentatonic,wholetone,chromatic,octatonic,messiaen1,messiaen2,messiaen3,messiaen4,messiaen5,messiaen6,messiaen7,ionian,dorian,phrygian,lydian,lydian-dominant,lydian-mixolydian,mixolydian,aeolian,locrian|}"
         ],
         "description": "Scales symbols"
     },
